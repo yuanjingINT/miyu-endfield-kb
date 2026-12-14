@@ -1,0 +1,12 @@
+# 塔卫研报/技能动作帧/精锐撕裂牙兽/passive_fx
+
+> 来源：终末地Wiki (fz.wiki) ｜ https://www.fz.wiki/wiki/%E5%A1%94%E5%8D%AB%E7%A0%94%E6%8A%A5/%E6%8A%80%E8%83%BD%E5%8A%A8%E4%BD%9C%E5%B8%A7/%E7%B2%BE%E9%94%90%E6%92%95%E8%A3%82%E7%89%99%E5%85%BD/passive_fx
+> 分类：技能动作帧 ｜ 最后更新：2026-09-16
+
+passive_fx
+eny_0067_hound2_passive_fx
+Passive
+塔卫研报/技能动作帧/精锐撕裂牙兽
+Default
+
+Category:技能动作帧

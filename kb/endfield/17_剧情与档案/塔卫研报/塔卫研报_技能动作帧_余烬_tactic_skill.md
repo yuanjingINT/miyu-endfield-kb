@@ -1,0 +1,16 @@
+# 塔卫研报/技能动作帧/余烬/tactic_skill
+
+> 来源：终末地Wiki (fz.wiki) ｜ https://www.fz.wiki/wiki/%E5%A1%94%E5%8D%AB%E7%A0%94%E6%8A%A5/%E6%8A%80%E8%83%BD%E5%8A%A8%E4%BD%9C%E5%B8%A7/%E4%BD%99%E7%83%AC/tactic_skill
+> 分类：技能动作帧 ｜ 最后更新：2026-11-26
+
+帧长 100 帧（30 帧 / 秒，约 3.33 秒）；第 75 帧起可取消。
+
+tactic_skill
+Default
+Active
+UltimateSkill
+塔卫研报/技能动作帧/余烬
+0-100/PlayAnimationAction/c97b8e
+UltimateSkill
+
+Category:技能动作帧

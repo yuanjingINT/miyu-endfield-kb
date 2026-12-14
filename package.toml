@@ -1,0 +1,11 @@
+[package]
+version = "0.2.0"
+name = { zh = "终末地百科", en = "Endfield wiki" }
+summary = { zh = "《明日方舟：终末地》百科知识库：7444 篇，干员、物品、装备、武器、活动、敌人、基建、攻略", en = "An Arknights: Endfield codex as a knowledge base: 7,444 pages of operators, items, gear, weapons, events, enemies, base building and guides" }
+author = "yuanjingINT"
+upstream = "https://github.com/yuanjingINT/miyu-endfield-kb"
+license = "CC-BY-NC-SA-4.0"
+icon = "book-open"
+
+# 知识库按约定放在 kb/<编号>/ 里，清单里不写。
+# 收录范围与授权见 kb/endfield/使用说明.md 和 LICENSE。

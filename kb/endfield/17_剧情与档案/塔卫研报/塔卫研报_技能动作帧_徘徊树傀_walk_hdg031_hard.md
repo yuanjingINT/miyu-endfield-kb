@@ -1,0 +1,40 @@
+# 塔卫研报/技能动作帧/徘徊树傀/walk_hdg031_hard
+
+> 来源：终末地Wiki (fz.wiki) ｜ https://www.fz.wiki/wiki/%E5%A1%94%E5%8D%AB%E7%A0%94%E6%8A%A5/%E6%8A%80%E8%83%BD%E5%8A%A8%E4%BD%9C%E5%B8%A7/%E5%BE%98%E5%BE%8A%E6%A0%91%E5%82%80/walk_hdg031_hard
+> 分类：技能动作帧 ｜ 最后更新：2026-11-26
+
+帧长 1020 帧（30 帧 / 秒，约 34 秒）；第 630 帧起可取消。
+
+eny_0128_babyents_walk_hdg031_hard
+walk_hdg031_hard
+EnemyMobSkill
+Active
+walk
+塔卫研报/技能动作帧/徘徊树傀
+0-1020/PlayAnimationAction/2bda43
+walk
+0-1020/MoveToAction/db5a0f
+UseTargetSettings
+SourceForward
+Direction
+None
+ClampForever
+ClampForever
+FixedSpeed
+SourceForward
+None
+None
+ActionSource
+SourceForward
+ActionOwner
+ActionSource
+Target
+None
+ClampForever
+ClampForever
+FixedSpeed
+ClampForever
+ClampForever
+FixedSpeed
+
+Category:技能动作帧
